@@ -1,0 +1,9 @@
+streamlit
+sentence-transformers
+torch
+torchvision
+pillow
+numpy
+faiss-cpu
+scikit-learn
+pandas

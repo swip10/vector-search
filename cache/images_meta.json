@@ -1,0 +1,30 @@
+[
+  {
+    "path": "./chats/22713469-mignonne-chat-isole-sur-solide-contexte-photo.jpg",
+    "label": "chats"
+  },
+  {
+    "path": "./chats/beautiful-bengal-cat.jpg",
+    "label": "chats"
+  },
+  {
+    "path": "./chats/istockphoto-1443562748-612x612.jpg",
+    "label": "chats"
+  },
+  {
+    "path": "./chiens/chien1.jpeg",
+    "label": "chiens"
+  },
+  {
+    "path": "./chiens/chien2.jpeg",
+    "label": "chiens"
+  },
+  {
+    "path": "./chiens/chien3.jpeg",
+    "label": "chiens"
+  },
+  {
+    "path": "./chiens/chiens4.jpeg",
+    "label": "chiens"
+  }
+]
